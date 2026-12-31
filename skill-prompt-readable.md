@@ -50,7 +50,7 @@ Please audit the following Markdown/HTML image tags against the attached SKILL.m
    ```
 11. Functional button under 10 chars (should pass): 
    ```html
-   <img src="btn_close.png" alt="Close.">
+   <img src="btn_close.png" alt="Close">
    ```
 12. Clickable header logo (should enforce functional link precedence over static logo): 
    ```html
