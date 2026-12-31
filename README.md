@@ -16,6 +16,20 @@ An AI-driven accessibility linter and specification designed for technical docum
 ---
 ## Quick start guide
 
+### To review the test prompt:
+The `skill-prompt.md` file provides sample alt text and expected
+outcomes to help you understand how the skill evaluates alt text.
+
+1. Open [skill-prompt-readable.md](skill-prompt-readable.md) in
+   GitHub. This GitHub-friendly version uses fenced code blocks
+   to preserve the literal HTML and Markdown image tags for
+   readability. Without these code blocks, GitHub attempts to
+   render images that are not included in the repository.
+
+2. The linter tests the text and syntax of these tags, not the
+   underlying image assets. Use [skill-prompt.md](skill-prompt.md)
+   when running the test.
+
 ### To test this linter:
 1. Open an LLM workspace (such as Claude, ChatGPT, or Gemini).
 2. Attach the `SKILL.md` file to a new chat window.
@@ -45,6 +59,7 @@ Use the deterministic rule logic in `SKILL.md` to author static prose checks in 
 | **`SKILL.md`** | Core AI Agent Skill definition and rules engine. |
 | **`README.md`** | Project overview and usage documentation. |
 | **`skill-prompt.md`** | Final test prompt for skill. |
+| **`skill-prompt-readable.md`** | GitHub-friendly version of the test prompt for review. |
 | **`LICENSE`** | CC BY-NC-ND 4.0 International License. |
 
 ---
