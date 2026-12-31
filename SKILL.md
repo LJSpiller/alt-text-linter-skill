@@ -23,7 +23,7 @@ Evaluate draft alt text against accessibility rules or generate compliant alt te
 - **Minimum Context Limit (10 Characters):** Descriptive alt text for screenshots and diagrams must be at least 10 characters long.
 - **Minimum Length Exceptions:** The 10-character lower limit does **NOT** apply to decorative images (`alt=""`), brand logos (`alt="Vero Finto"`), or functional action labels (e.g., `alt="Close"`, `alt="Submit"`).
 
-  ### 3. Asset Type, Prefixes, and Hybrids
+### 3. Asset Type, Prefixes, and Hybrids
 - **Allowed Prefixes:** Start descriptions of technical assets with specific asset types: `"A screenshot of..."` or `"A diagram of..."`.
 - **Banned Prefixes:** Never start alt text with `"An image of..."` or `"A photo of..."`.
 - **Hybrid Visual Tie-Breaker:** For UI screenshots containing charts, flowcharts, or architecture diagrams:
@@ -33,7 +33,7 @@ Evaluate draft alt text against accessibility rules or generate compliant alt te
   - **Ambiguous Context Handling:** If no qualifying heading or paragraph indicates either reading, do not guess. Flag the tag as **NEEDS CONTEXT** and prompt the author to confirm which reading applies, rather than defaulting to either prefix.
 
 ### 4. Grammar
-- **Punctuation:** Always use standard capitalization and end with a period or terminal punctuation.
+- **Punctuation:** Always use standard capitalization and end with a period or terminal punctuation. Alt text consisting of button labels, other functional action labels, or brand names identifying logos is exempt from the terminal punctuation requirement.
 - **Tone:** Plain English, no unexplained acronyms or industry jargon. No file names, copyright notices, or author attributions.
 
 ### 5. Special Asset Types and Functional Precedence
