@@ -16,7 +16,7 @@ Please audit the following Markdown/HTML image tags against the attached SKILL.m
 8. Banned stock photo / non-technical image: <img src="office_team.jpg" alt="Photo of software engineers collaborating around a conference table.">
 9. Banned generic prefix ("An image of"): <img src="token_generator.png" alt="An image of the API bearer token generation button in the developer console.">
 10. Primary logo usage (should pass): <img src="verofinto_header_logo.png" alt="Vero Finto">
-11. Functional button under 10 chars (should pass): <img src="btn_close.png" alt="Close.">
+11. Functional button under 10 chars (should pass): <img src="btn_close.png" alt="Close">
 12. Clickable header logo (should enforce functional link precedence over static logo): <a href="/"><img src="verofinto_logo.png" alt="Vero Finto"></a>
 13. Hybrid UI and chart screenshot (should test tie-breaker logic): <!-- Context: Tutorial on reading system throughput metrics --> <img src="metrics_dashboard.png" alt="A screenshot of the metrics dashboard showing system throughput spikes during peak hours.">
 
