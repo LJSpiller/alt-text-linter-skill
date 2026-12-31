@@ -1,6 +1,7 @@
 # Alt text linter skill
 ![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)
 ![Made with VS Code](https://img.shields.io/badge/Made%20with-VS%20Code-blue?logo=visual-studio-code)
+![Agent Skill](https://img.shields.io/badge/Type-Agent%20Skill-purple)
 
 An AI-driven accessibility linter and specification designed for technical documentation repositories and docs-as-code workflows. Codified as a vendor-agnostic Agent Skill (`SKILL.md`), this tool enforces WCAG 2.1/2.2 Non-Text Content (1.1.1) compliance, character budgets, prefix conventions, and functional visual precedence across technical documentation assets.
 
