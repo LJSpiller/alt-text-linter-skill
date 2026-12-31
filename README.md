@@ -17,18 +17,11 @@ An AI-driven accessibility linter and specification designed for technical docum
 ## Quick start guide
 
 ### To review the test prompt:
-The `skill-prompt.md` file provides sample alt text and expected
-outcomes to help you understand how the skill evaluates alt text.
+The `skill-prompt.md` file provides sample alt text and expected outcomes to help you understand how the skill evaluates alt text.
 
-1. Open [skill-prompt-readable.md](skill-prompt-readable.md) in
-   GitHub. This GitHub-friendly version uses fenced code blocks
-   to preserve the literal HTML and Markdown image tags for
-   readability. Without these code blocks, GitHub attempts to
-   render images that are not included in the repository.
+1. Open [skill-prompt-readable.md](skill-prompt-readable.md) in GitHub. This GitHub-friendly version uses fenced code blocks to preserve the literal HTML and Markdown image tags for readability. Without these code blocks, GitHub attempts to render images that are not included in the repository.
 
-2. The linter tests the text and syntax of these tags, not the
-   underlying image assets. Use [skill-prompt.md](skill-prompt.md)
-   when running the test.
+2. The linter tests the text and syntax of these tags, not the underlying image assets. Use [skill-prompt.md](skill-prompt.md) when running the test.
 
 ### To test this linter:
 1. Open an LLM workspace (such as Claude, ChatGPT, or Gemini).
@@ -48,7 +41,10 @@ outcomes to help you understand how the skill evaluates alt text.
 3. Set the project system prompt: *"Enforce the accessibility rules defined in SKILL.md whenever reviewing or generating image alt text."*
 
 #### Option C: CI/CD pipeline translation
-Use the deterministic rule logic in `SKILL.md` to author static prose checks in tools like **Vale** or **Spectral** for automated PR checks.
+
+1. Review the rules in `SKILL.md` and identify those suitable for deterministic validation, such as missing alt attributes, banned prefixes, placeholders, and character limits.
+2. Implement the applicable rules using tools such as Vale or Spectral. Rules requiring contextual interpretation may need additional logic or human review.
+3. Configure your CI/CD pipeline to run these checks against documentation changes and report violations in pull requests.
 
 ---
 
